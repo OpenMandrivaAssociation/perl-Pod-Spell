@@ -3,10 +3,10 @@
 Summary:	A formatter for spellchecking Pod
 Name:		perl-%{modname}
 Version:	1.27
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Pod-Spell
 Source0:	http://www.cpan.org/modules/by-module/Pod/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
